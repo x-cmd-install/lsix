@@ -1,15 +1,64 @@
-- repo: nix_stable_24_05
+- repo: raspbian_stable
+  subrepo: main
   srcname: lsix
+  binnames:
+    - lsix
   visiblename: lsix
-  version: 1.8.2
-  origversion: null
-  status: outdated
-  summary: Shows thumbnails in terminal using sixel graphics
+  version: 1.9.1
+  origversion: 1.9.1-2
+  status: newest
   maintainers:
-    - justinlime1999@gmail.com
-    - hi@xuann.wang
+    - n@sail.ng
+    - tar@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: lsix
+  binnames:
+    - lsix
+  visiblename: lsix
+  version: 1.9.1
+  origversion: 1.9.1-2
+  status: newest
+  maintainers:
+    - n@sail.ng
+    - tar@debian.org
+  categories:
+    - misc
+- repo: scoop
+  subrepo: main
+  binname: lsix
+  visiblename: lsix
+  version: 1.9.1
+  origversion: null
+  status: newest
   licenses:
     - GPL-3.0-only
+- repo: pkgsrc_2026_3
+  srcname: graphics/lsix
+  binname: lsix
+  visiblename: graphics/lsix
+  version: 1.9.1
+  origversion: null
+  status: newest
+  summary: Like ls, but for images
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - graphics
+- repo: pkgsrc_current
+  srcname: graphics/lsix
+  binname: lsix
+  visiblename: graphics/lsix
+  version: 1.9.1
+  origversion: null
+  status: newest
+  summary: Like ls, but for images
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - graphics
 - repo: alpine_edge
   subrepo: testing
   srcname: lsix
@@ -202,6 +251,18 @@
   summary: Like ls, but for images, shows thumbnails in terminal using sixel graphics
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_24_05
+  srcname: lsix
+  visiblename: lsix
+  version: 1.8.2
+  origversion: null
+  status: outdated
+  summary: Shows thumbnails in terminal using sixel graphics
+  maintainers:
+    - justinlime1999@gmail.com
+    - hi@xuann.wang
+  licenses:
+    - GPL-3.0-only
 - repo: nix_stable_24_11
   srcname: lsix
   visiblename: lsix
@@ -250,6 +311,18 @@
     - hi@xuann.wang
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: lsix
+  visiblename: lsix
+  version: 1.9.1
+  origversion: null
+  status: newest
+  summary: Shows thumbnails in terminal using sixel graphics
+  maintainers:
+    - justinlime1999@gmail.com
+    - hi@xuann.wang
+  licenses:
+    - GPL-3.0-only
 - repo: nix_unstable
   srcname: lsix
   visiblename: lsix
@@ -262,31 +335,6 @@
     - hi@xuann.wang
   licenses:
     - GPL-3.0-only
-- repo: parabola
-  subrepo: extra
-  srcname: lsix
-  binname: lsix
-  visiblename: lsix
-  version: 1.9.1
-  origversion: 1.9.1-2
-  status: newest
-  summary: Like ls, but for images, shows thumbnails in terminal using sixel graphics
-  licenses:
-    - GPL-3.0-or-later
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: lsix
-  binnames:
-    - lsix
-  visiblename: lsix
-  version: 1.9.1
-  origversion: 1.9.1-2
-  status: newest
-  maintainers:
-    - n@sail.ng
-    - tar@debian.org
-  categories:
-    - misc
 - repo: parrot
   subrepo: parrot/main
   srcname: lsix
@@ -301,31 +349,21 @@
     - tar@debian.org
   categories:
     - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: lsix
+  binnames:
+    - lsix
+  visiblename: lsix
+  version: 1.9.1
+  origversion: 1.9.1-2
+  status: newest
+  maintainers:
+    - n@sail.ng
+    - tar@debian.org
+  categories:
+    - misc
 - repo: pkgsrc_2026_2
-  srcname: graphics/lsix
-  binname: lsix
-  visiblename: graphics/lsix
-  version: 1.9.1
-  origversion: null
-  status: newest
-  summary: Like ls, but for images
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - graphics
-- repo: pkgsrc_2026_3
-  srcname: graphics/lsix
-  binname: lsix
-  visiblename: graphics/lsix
-  version: 1.9.1
-  origversion: null
-  status: newest
-  summary: Like ls, but for images
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - graphics
-- repo: pkgsrc_current
   srcname: graphics/lsix
   binname: lsix
   visiblename: graphics/lsix
@@ -351,43 +389,6 @@
     - tar@debian.org
   categories:
     - utils
-- repo: raspbian_stable
-  subrepo: main
-  srcname: lsix
-  binnames:
-    - lsix
-  visiblename: lsix
-  version: 1.9.1
-  origversion: 1.9.1-2
-  status: newest
-  maintainers:
-    - n@sail.ng
-    - tar@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: lsix
-  binnames:
-    - lsix
-  visiblename: lsix
-  version: 1.9.1
-  origversion: 1.9.1-2
-  status: newest
-  maintainers:
-    - n@sail.ng
-    - tar@debian.org
-  categories:
-    - misc
-- repo: scoop
-  subrepo: main
-  binname: lsix
-  visiblename: lsix
-  version: 1.9.1
-  origversion: null
-  status: newest
-  licenses:
-    - GPL-3.0-only
 - repo: termux
   srcname: lsix
   binname: lsix
