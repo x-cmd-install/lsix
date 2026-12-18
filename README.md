@@ -43,27 +43,12 @@ Total: **210** lines of code across **2** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last720d | 2024-12-26 | 0 | 0 | 0 | 1 | 2 | 0 |
-
-## Distribution status
-
-Reported by **38** distros on [repology.org](https://repology.org/project/lsix). **33** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.9.1` | ✅ latest |
-| Debian 14 | `1.9.1` | ✅ latest |
-| Debian 13 | `1.9.1` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.9.1` | ✅ latest |
-| Arch | `1.9.1` | ✅ latest |
-| Homebrew | `1.9.1` | ✅ latest |
-| Nix unstable | `1.9.1` | ✅ latest |
-| Alpine edge | `1.8.2` | ⚠️ outdated |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last720d | 2024-12-28 | 0 | 0 | 0 | 1 | 2 | 0 |
 
 ## Improve this data
 
@@ -74,4 +59,4 @@ Install metadata for lsix lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:12:11Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:43:46Z._
