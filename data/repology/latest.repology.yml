@@ -1,49 +1,3 @@
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: lsix
-  binname: lsix
-  visiblename: lsix
-  version: 1.9.1
-  origversion: 1.9.1-2
-  status: newest
-  summary: Like ls, but for images, shows thumbnails in terminal using sixel graphics
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_24_11
-  srcname: lsix
-  visiblename: lsix
-  version: 1.9.1
-  origversion: null
-  status: newest
-  summary: Shows thumbnails in terminal using sixel graphics
-  maintainers:
-    - justinlime1999@gmail.com
-    - hi@xuann.wang
-  licenses:
-    - GPL-3.0-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: lsix
-  binname: lsix
-  visiblename: lsix
-  version: 1.9.1
-  origversion: 1.9.1-2
-  status: newest
-  summary: Like ls, but for images, shows thumbnails in terminal using sixel graphics
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_24_05
-  srcname: lsix
-  visiblename: lsix
-  version: 1.8.2
-  origversion: null
-  status: outdated
-  summary: Shows thumbnails in terminal using sixel graphics
-  maintainers:
-    - justinlime1999@gmail.com
-    - hi@xuann.wang
-  licenses:
-    - GPL-3.0-only
 - repo: alpine_edge
   subrepo: testing
   srcname: lsix
@@ -214,6 +168,52 @@
   summary: Like ls, but for images, shows thumbnails in terminal using sixel graphics
   licenses:
     - GPL-3.0-or-later
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: lsix
+  binname: lsix
+  visiblename: lsix
+  version: 1.9.1
+  origversion: 1.9.1-2
+  status: newest
+  summary: Like ls, but for images, shows thumbnails in terminal using sixel graphics
+  licenses:
+    - GPL-3.0-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: lsix
+  binname: lsix
+  visiblename: lsix
+  version: 1.9.1
+  origversion: 1.9.1-2
+  status: newest
+  summary: Like ls, but for images, shows thumbnails in terminal using sixel graphics
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_24_05
+  srcname: lsix
+  visiblename: lsix
+  version: 1.8.2
+  origversion: null
+  status: outdated
+  summary: Shows thumbnails in terminal using sixel graphics
+  maintainers:
+    - justinlime1999@gmail.com
+    - hi@xuann.wang
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_24_11
+  srcname: lsix
+  visiblename: lsix
+  version: 1.9.1
+  origversion: null
+  status: newest
+  summary: Shows thumbnails in terminal using sixel graphics
+  maintainers:
+    - justinlime1999@gmail.com
+    - hi@xuann.wang
+  licenses:
+    - GPL-3.0-only
 - repo: nix_stable_25_05
   srcname: lsix
   visiblename: lsix
@@ -275,7 +275,7 @@
   licenses:
     - GPL-3.0-only
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: lsix
   binnames:
     - lsix
@@ -289,7 +289,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: lsix
   binnames:
     - lsix
@@ -469,3 +469,15 @@
     - tar@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: lsix-git
+  binname: lsix-git
+  visiblename: lsix-git
+  version: 1.8.r7.g698f5a0
+  origversion: 1.8.r7.g698f5a0-1
+  status: rolling
+  summary: Like ls but for images, shows thumbnails in terminal using sixel graphics
+  maintainers:
+    - brokenpip3@aur
+  licenses:
+    - GPL3
